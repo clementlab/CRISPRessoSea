@@ -372,3 +372,10 @@ CTLA4_site9_ontarget	GGACTGAGGGCCATGGACAC,GGACTGAGGGCCATGGACACGGG
 **See also:**  
 - The parsing logic for these files is implemented in `parse_target_info`, `parse_sample_file`, and `rewrite_alternate_alleles` in `CRISPRessoSea.py`.
 - For more details, see the comments in the code or run with the `--help` flag.
+
+
+## Citation
+
+If you use CRISPRessoSea in your research, please cite:
+
+Coleman S, Tye J, Furniss D, et al. [**CRISPRessoSea: streamlined analysis and comparison of pooled amplicon CRISPR screens.**](https://link.springer.com/article/10.1186/s12859-026-06518-9) *BMC Bioinformatics.* 2026;27:210. https://doi.org/10.1186/s12859-026-06518-9
